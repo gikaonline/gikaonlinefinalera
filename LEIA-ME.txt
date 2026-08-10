@@ -1,0 +1,7 @@
+GIKA SITE FINAL — PÁGINAS SEPARADAS
+
+Envie TODO o conteúdo desta pasta para um repositório NOVO no GitHub. Não envie o ZIP fechado.
+
+GitHub Pages: Settings > Pages > Deploy from a branch > main > /(root) > Save.
+
+O site contém Home, Work e categorias separadas, About, CV e Contact. Portfolio, CV, e-mail e Instagram são clicáveis.
